@@ -1,4 +1,4 @@
-# TaskFlow — Full-Stack Task Manager with CI/CD
+# TaskFlow — Full-Stack Task Manager with CI/CD something
 
 [![Java 17](https://img.shields.io/badge/Java-17%20LTS-ED8B00?style=flat&logo=openjdk&logoColor=white)](https://openjdk.org/)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.3.4-6DB33F?style=flat&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
